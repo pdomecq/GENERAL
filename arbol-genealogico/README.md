@@ -11,7 +11,7 @@ Grado de certeza: **[C]** confirmado en fuentes de referencia (Wikipedia, Real A
 
 ## El libro de familia: «De dónde venimos»
 
-En [`libro/`](libro/) está el libro, escrito en nombre de los hermanos Domecq Vergara, maquetado para encuadernar en tapa dura a **168 × 240 mm** (132 páginas):
+En [`libro/`](libro/) está el libro, escrito en nombre de los hermanos Domecq Vergara, maquetado para encuadernar en tapa dura a **168 × 240 mm** (128 páginas):
 
 - [`De-donde-venimos-imprenta.pdf`](libro/De-donde-venimos-imprenta.pdf): el interior para la imprenta, a 174 × 246 mm (3 mm de sangrado por lado, con la caja de corte marcada), páginas sueltas y consecutivas, total múltiplo de 4, capítulos en página impar.
 - [`De-donde-venimos-cubierta-stamping.pdf`](libro/De-donde-venimos-cubierta-stamping.pdf): la cubierta para grabar en oro sobre símil piel (contraportada + lomo + portada y 20 mm por lado para forrar el cartón). Lo negro es lo que se graba.
@@ -20,7 +20,7 @@ En [`libro/`](libro/) está el libro, escrito en nombre de los hermanos Domecq V
 - [`De-donde-venimos.pdf`](libro/De-donde-venimos.pdf): el mismo libro recortado, para leer en pantalla, y su versión web, [`libro.html`](libro/libro.html).
 
 - **Contenido:** diez capítulos (quiénes somos, la línea más antigua, las nueve ramas con su árbol y sus fichas, títulos, órdenes y cuatro costados, personajes, apellidos y escudos, cronología, el árbol completo y lo que queda por investigar), las fuentes y unas páginas para completar a mano.
-- **Ilustraciones:** las armas de los cuatro costados en la portada, los escudos de Domecq, Bohórquez, Vergara, López de Carrizosa, Villavicencio, Figueroa y Spínola, las cruces de las órdenes y las coronas de los títulos junto a cada antepasado, dos mapas (orígenes de las familias y la tierra de Cádiz y Sevilla), la ilustración del valle del Roncal y unas treinta imágenes de Wikimedia Commons: retratos de familia (Pedro Domecq Lembeye, Pedro Domecq Loustau y Carmen Núñez de Villavicencio, González Ángel, Thebussem, Olaguer Feliú, Meléndez Bruna, Molina, Ahumada, Gómez-Imaz, Cañal), los reyes que dieron los títulos, Alfonso X, un grabado de la bodega de González y Byass (1865), el mapa de la Audiencia de Quito (1779) y vistas de Usquain, Orthez, Navarrenx, Urzainqui, Ubrique y Jerez. Los autores y licencias van en el capítulo de fuentes.
+- **Ilustraciones:** las armas de los cuatro costados en la portada, los escudos de Domecq, Bohórquez, Vergara, López de Carrizosa, Villavicencio, Figueroa y Spínola, las cruces de las órdenes y las coronas de los títulos junto a cada antepasado, dos mapas (orígenes de las familias y la tierra de Cádiz y Sevilla), la ilustración del valle del Roncal y unas treinta imágenes de Wikimedia Commons: retratos de familia (Pedro Domecq Lembeye, Pedro Domecq Loustau y Carmen Núñez de Villavicencio, González Ángel, Thebussem, Olaguer Feliú, Meléndez Bruna, Molina, Ahumada, Bruna, Gómez-Imaz, Cañal), la *Adoración de los Reyes Magos* de Velázquez, los reyes que dieron los títulos, Alfonso X, un grabado de la bodega de González y Byass (1865), el mapa de la Audiencia de Quito (1779) y vistas de Usquain, Orthez, Navarrenx, Urzainqui, Ubrique y Jerez. Los autores y licencias van en el capítulo de fuentes.
 
 Los datos salen de `arbol.html`, así que el libro se rehace con lo último del árbol:
 
@@ -40,7 +40,7 @@ Pensado para [La Imprenta CG](https://imprentaonline.laimprentacg.com/es/product
 | Opción | Elegir |
 |---|---|
 | Tamaño | 168 × 240 |
-| Páginas | 132 en color y 0 en blanco y negro, impresión a dos caras |
+| Páginas | 128 en color y 0 en blanco y negro, impresión a dos caras |
 | Papel | estucado mate, 150 g (o 130 g, más ligero) |
 | Guardas | offset ahuesado |
 | Símil piel | verde (también hay marrón, negro, rojo y azul oscuro) |
@@ -132,7 +132,8 @@ Antepasados directos, con su número, y parientes cercanos, con la persona de tu
 - **María del Carmen de la Rocha y Pérez (nº 53).** I marquesa de Fiel Pérez Calixto (1894), título heredado del que Fernando VII concedió en 1820 a su medio tío quiteño.
 - **Pedro Pérez Muñoz (nº 214) y Joaquín de Molina y Zulueta (nº 430), en Quito.** El primero, malagueño de Colmenar, fue alcalde de Quito en 1797 y escribió unas cartas sobre la rebelión de 1809–1815; murió en Jerez en 1842. El segundo, su suegro, jefe de escuadra, presidió la Real Audiencia de Quito en 1810–1811.
 - **Salvador Meléndez Bruna (nº 146).** Combatió en Trafalgar, gobernó Puerto Rico de 1809 a 1820 y fue comendador de Calatrava. Su hermano Luis fue el I marqués de Negrón.
-- **Agustín de Ahumada y Villalón, hermano de tu 7.ª abuela María Luisa (nº 587).** Virrey de Nueva España de 1755 a 1760.
+- **Francisco de Bruna y Ahumada, hermano de tu 7.ª abuela Teresa (nº 293).** Granada, 1719 – Sevilla, 1807. Rector de la Universidad de Sevilla, oidor decano de la Audiencia, teniente de alcaide de los Reales Alcázares, director de la Escuela de Bellas Artes y caballero de Calatrava. Tuvo la *Adoración de los Reyes Magos* de Velázquez (1619), hoy en el Prado; su sobrino Luis Meléndez la ofreció al rey. Es, casi con seguridad, el pariente «del Goya o el Velázquez» que se recordaba en la familia.
+- **Agustín de Ahumada y Villalón, hermano de tu 8.ª abuela María Luisa (nº 587).** Virrey de Nueva España de 1755 a 1760.
 - **Ignacio Vázquez Gutiérrez (nº 94).** Alcalde de Sevilla hacia 1840, fundador del Banco Agrícola de Sevilla y presidente del Real Círculo de Labradores en 1861.
 - **Bartolomé Bohórquez Rubiales (nº 20), diputado y senador.** Terrateniente de Ubrique, representó a la Sierra de Cádiz en siete legislaturas: seis como diputado por Grazalema desde 1899 y una como senador por Cádiz en 1919–1920.
 - **Fermín Bohórquez Gómez, hermano de tu bisabuelo José (nº 10).** Compró en 1946 la ganadería que lleva su nombre; su hijo Fermín Bohórquez Escribano fue un célebre rejoneador.
@@ -248,7 +249,7 @@ Antepasados directos, con su número, y parientes cercanos, con la persona de tu
 266. Gregorio José de Angulo y Tamariz (1747–1789) **[Á]** · 267. María Josefa Lasso de la Vega y Fernández de Bobadilla (1750–1825) **[Á]**
 268. Tomás Olaguer Feliú **[Á]** · 269. María Josefa Heredia (Jaca, 1716) **[Á]**
 294. Lorenzo Narciso Beyens Hurwing, caballero de Carlos III **[Á]** · 295. María Belén Beyens Geraldino **[Á]**
-292. Antonio Meléndez y Maltés (Isla de León, 1705–1772), oidor de la Real Audiencia de Sevilla **[Á]** · 293. Teresa de Bruna y Ahumada (Palma de Mallorca) **[Á]**
+292. Antonio Meléndez y Maltés (Isla de León, 1705–1772), oidor de la Real Audiencia de Sevilla **[Á]** · 293. Teresa de Bruna y Ahumada (Palma de Mallorca) **[C]**
 276. Patricio O'Neale Fernández **[Á]** · 277. María Antonia Bray Warnes **[Á]**
 428. José Ramón Pérez y Fernández de Tejada **[Á]** · 429. María Muñoz y Molina **[Á]** — padres de Pedro Pérez Muñoz.
 430. Joaquín de Molina y Zulueta († 1821), jefe de escuadra, presidente de la Real Audiencia de Quito (1810–1811) **[C]**
@@ -263,7 +264,7 @@ Antepasados directos, con su número, y parientes cercanos, con la persona de tu
 534. Antonio García Lasso de la Vega y Rivas (Écija, 1708) **[Á]** · 535. Francisca Fernández de Bobadilla y Galindo **[Á]**
 704. Ignacio Teodomiro Mora-Figueroa y Gutiérrez del Mazo, II marqués de Tamarón, caballero de Calatrava (1711) **[Á]** · 705. María Magdalena Pertiet y Boillot **[Á]**
 584. José Meléndez Valdés y Cárdenas (Córdoba, n. 1669), regidor perpetuo de Cádiz **[Á]** · 585. Nicolasa Maltés Negrón de la Vega (Cádiz, n. 1676) **[Á]** — de los Maltés Negrón tomó nombre el marquesado de Negrón.
-586. Andrés López de Bruna y Cabeza (Lucena), presidente de la Real Audiencia de Mallorca **[Á]** · 587. María Luisa de Ahumada y Villalón (Ronda), hermana del virrey de Nueva España Agustín de Ahumada **[Á]**
+586. Andrés López de Bruna y Cabeza (Lucena), presidente de la Real Audiencia de Mallorca **[C]** · 587. María Luisa de Ahumada y Villalón (Ronda), hermana del virrey de Nueva España Agustín de Ahumada **[C]**
 
 ## XI · 9.º abuelos
 1408. Diego Pablo de Mora-Figueroa, Miranda y Morales, I marqués de Tamarón (1712), caballero de Calatrava, vecino de Cádiz **[C]**
@@ -293,7 +294,6 @@ Las órdenes militares piden probar la nobleza de sangre de los cuatro abuelos, 
 
 ## Lagunas y pistas
 - **Padres de Ana María Gómez Bohórquez (nº 42–43):** pedir en el Registro Civil de Jerez la certificación literal de nacimiento de su hijo Fermín Bohórquez Gómez (10-IX-1904), que recoge los cuatro abuelos.
-- **El catedrático del Goya o el Velázquez:** en la familia se recuerda a un antepasado de la rama de tu abuela Victoria, catedrático y estudioso de origen granadino con vida en Sevilla, que tuvo un Goya o un Velázquez y lo donó. No se ha podido identificar. Los que más se le parecen son Manuel Gómez-Imaz (nº 46) y su nieto José de Mora-Figueroa y Gómez-Imaz, VIII marqués de Tamarón, pero ninguno era de Granada ni consta que donara un Goya o un Velázquez.
 - **Padres de Eduardo Vergara Lacave (nº 12–13):** Juan Vicente Vergara Sanchiz y Eugenia María Lacave Patero, según el árbol de Luis Manuel de Villena; su acta de nacimiento (Jerez, 1940) lo dejaría documentado.
 - **Los Eizaguirre de México (nº 62–63):** salen de un árbol publicado y encajan por nombre, apellidos y fecha; la partida de bautismo de María Josefa (Zacatecas, 1891) o su partida de boda lo probarían.
 - **Eduardo Vergara (nº 48) y los Vergara del Roncal:** encaja por fechas, bodega y nombres, pero falta el documento. El libro de Alfonso de la Calle Vergara probablemente trae el árbol completo.

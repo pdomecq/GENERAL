@@ -4,7 +4,7 @@ Uso: python3 preparar_fotos.py CARPETA_DE_DESCARGAS
 
 Las descargas se nombran como el archivo de Commons, con los caracteres raros
 cambiados por «_» y cortado a 80 caracteres. Cada imagen se recorta según el
-catálogo de fotos.py, se reduce a 1000 px como mucho y se guarda en JPEG.
+catálogo de fotos.py, se reduce a 1600 px como mucho y se guarda en JPEG.
 """
 import re
 import sys
@@ -14,7 +14,7 @@ from PIL import Image, ImageOps
 
 from fotos import DIR, FOTOS
 
-MAX = 1000
+MAX = 1600
 
 
 def local(name):

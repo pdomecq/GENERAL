@@ -205,6 +205,7 @@ BASE_CSS = """
   .ph img{display:block;height:48mm;width:auto;border:.5pt solid var(--line);padding:1.5mm;background:#fff}
   .ph figcaption{display:table-caption;caption-side:bottom;font-style:italic;font-size:8.2pt;line-height:1.32;color:var(--muted);text-align:center;padding-top:1.8mm}
   .ph.wide img{height:auto;width:118mm;max-width:100%}
+  .ph.tall img{height:auto;width:90mm;max-width:100%}
   .photos.kings{gap:4mm 5mm}
   .photos.kings .ph img{height:34mm}
   .photos.kings .ph figcaption{font-size:7.8pt}
@@ -348,6 +349,7 @@ PRINT_CSS = """
   .photos{max-width:134mm;gap:4mm 6mm}
   .ph img{height:42mm}
   .ph.wide img{width:112mm}
+  .ph.tall img{height:140mm;width:auto}
   .photos.kings{gap:3mm 4mm}
   .photos.kings .ph img{height:29mm}
   .photos.mixed .ph img{height:38mm}
