@@ -176,7 +176,7 @@ Antepasados directos, con su número, y parientes cercanos, con la persona de tu
 27. María Josefa Patero d'Etchecopar **[Á]** — su segundo apellido es el de Juan Pablo Echecopar, socio de Pedro Lacave en Lacave y Echecopar (1830–1870).
 28. = nº 16 · 29. = nº 17
 30. Pedro López de Carrizosa y Giles (1868–1930), I barón de Algar del Campo (1907) **[C]**
-31. María Josefa de Eizaguirre y Dasqui-Leguía (1892–1973) **[C]** — todo indica que nació en México (ver nº 62–63).
+31. María Josefa (Josefa Catalina) de Eizaguirre y Darqui-Leguía (Ciudad de México, 1891 – 1973) **[C]** — casó en 1913.
 
 ## VI · Trastatarabuelos (4.º abuelos)
 32. Pedro Domecq Loustau (Usquain, 10-IX-1824 – Saint-Gladie, 5-IX-1894), creador del brandy Fundador **[C]**
@@ -193,7 +193,7 @@ Antepasados directos, con su número, y parientes cercanos, con la persona de tu
 52. Lorenzo Lacave Perrot (1846–1905), marqués consorte de Fiel Pérez Calixto **[Á]** · 53. María del Carmen de la Rocha y Pérez (Jerez, 1859–1926), I marquesa de Fiel Pérez Calixto (1894) **[C]** — el título sigue en la familia: hoy es V marqués su bisnieto Juan Lacave y Vergara. Hija de Francisco de Paula Rocha y Aranda y de María Josefa Pérez y Molina; casó el 21-VI-1882.
 60. Francisco Javier López de Carrizosa y Pavón (1825–1882), VIII marqués de Casa Pavón y I de Mochales **[C]**
 61. María del Rosario de Giles y Rivero (1837–1899) **[C]**
-62. José Andrés Eizaguirre Ganchegui (1857–1910) **[D]** · 63. Josefa Darqui-Leguía Sánchez (Tampico, h. 1859 – 1891) **[D]** — casaron el 10-I-1889 en Sauceda de la Borda (Zacatecas, México); el árbol del Seminario de Genealogía Mexicana les da una hija Josefa Catalina, nacida en 1891, que por nombre, apellidos y fecha sería la nº 31.
+62. José Andrés Eizaguirre Ganchegui (Vergara, 1857 – Ciudad de México, 1910) **[C]** · 63. Josefa Darqui-Leguía Sánchez (Tampico, 1859 – Ciudad de México, 1891) **[C]** — casaron el 10-I-1889 en Sauceda de la Borda (Zacatecas). Filiación confirmada en el *Anuario de Historia de la Iglesia Andaluza* XIII (2020), nota 625.
 
 ## VII · 5.º abuelos
 64. Pierre Pascal (Pedro Pascual) Domecq Lembeye (h. 1783–1848) **[C]** · 65. Marie de Loustau **[C]**
@@ -209,7 +209,7 @@ Antepasados directos, con su número, y parientes cercanos, con la persona de tu
 98. Pedro José Lassaletta **[Á]** · 99. Juana Fesser Kirchmayr **[Á]** — comerciantes de Cádiz.
 100. Juan Sanchiz Sanjurjo (n. 1791) **[Á]** · 101. Josefa Basadre Abona (n. 1784) **[Á]**
 106. Francisco de Paula Rocha y Aranda **[Á]** · 107. María Josefa Pérez y Molina **[Á]** — por ella, la rama de Quito.
-126. Salvador Darqui-Leguía (n. 1817) **[D]** · 127. Rosalía Sánchez Domínguez **[D]** — en México.
+126. Salvador Darqui Leguía (n. 1817), comerciante en Tampico **[C]** · 127. Rosalía Sánchez Domínguez **[C]**
 76. José Nicolás Enrile Desportes **[Á]** · 77. María del Carmen Méndez de Sotomayor y Bosolongo **[Á]**
 78. Juan González de la Mota, comerciante de Jerez **[C]** · 79. Antonia Velázquez Gómez, de Medina Sidonia **[C]** — padres también de Ana, mujer de Antonio de Zulueta (Revista de Historia de El Puerto, 2023).
 80. Bartolomé Bohórquez Marchán **[Á]** · 81. Rafaela Zarco Morales **[Á]** — abuelos paternos del diputado.
@@ -295,7 +295,7 @@ Las órdenes militares piden probar la nobleza de sangre de los cuatro abuelos, 
 ## Lagunas y pistas
 - **Padres de Ana María Gómez Bohórquez (nº 42–43):** pedir en el Registro Civil de Jerez la certificación literal de nacimiento de su hijo Fermín Bohórquez Gómez (10-IX-1904), que recoge los cuatro abuelos.
 - **Padres de Eduardo Vergara Lacave (nº 12–13):** Juan Vicente Vergara Sanchiz y Eugenia María Lacave Patero, según el árbol de Luis Manuel de Villena; su acta de nacimiento (Jerez, 1940) lo dejaría documentado.
-- **Los Eizaguirre de México (nº 62–63):** salen de un árbol publicado y encajan por nombre, apellidos y fecha; la partida de bautismo de María Josefa (Zacatecas, 1891) o su partida de boda lo probarían.
+- **Los Darqui-Leguía (nº 126):** falta el pueblo vasco del que salió Salvador para Tampico; hay Darqui o Darquy en Bayona y Ustaritz desde el siglo XVII.
 - **Eduardo Vergara (nº 48) y los Vergara del Roncal:** encaja por fechas, bodega y nombres, pero falta el documento. El libro de Alfonso de la Calle Vergara probablemente trae el árbol completo.
 - **Enlace medieval y señores de Valhermoso (1543–1681):** ver la tabla de la línea más antigua.
 - **Lacoste y Torquemada:** no aparecen como antepasados directos en ninguna rama documentada. Los Lacoste están muy cerca: Juan Pedro Lacoste heredó en 1764 con Juan Haurie el negocio del que salió la casa Domecq, y Ana María Lacoste Salazar se casó en 1821 con Pedro Lacave Miramont, sin hijos. De Torquemada no hay rastro. Si están, será en las ramas que aún faltan: Gómez (la mujer del diputado Bohórquez), Patero–Etchecopar o González de la Mota.

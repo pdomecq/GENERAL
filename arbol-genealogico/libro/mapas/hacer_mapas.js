@@ -117,7 +117,7 @@ function label(p, name, sub, opts = {}) {
     `<text x="10" y="36" font-size="10.5" ${FONT} fill="${C.ink}">Quito · Pérez Muñoz, Molina</text>` +
     `<text x="10" y="52" font-size="10.5" ${FONT} fill="${C.ink}">Puerto Rico · Meléndez Bruna</text>` +
     `<text x="10" y="68" font-size="10.5" ${FONT} fill="${C.ink}">La Habana · Gómez-Imaz</text>` +
-    `<text x="10" y="84" font-size="10.5" ${FONT} fill="${C.ink}">México · Soto</text></g>`;
+    `<text x="10" y="84" font-size="10.5" ${FONT} fill="${C.ink}">México · Soto, Darqui-Leguía</text></g>`;
   body += `<text x="40" y="400" font-size="13" ${FONT} font-style="italic" fill="#7A8C96">Océano Atlántico</text>`;
   body += `<text x="452" y="428" font-size="12" ${FONT} font-style="italic" fill="#7A8C96">Mar Mediterráneo</text>`;
   body += compass(W - 46, 50, 15);
