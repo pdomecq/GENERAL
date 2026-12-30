@@ -11,7 +11,7 @@ Grado de certeza: **[C]** confirmado en fuentes de referencia (Wikipedia, Real A
 
 ## El libro de familia: «De dónde venimos»
 
-En [`libro/`](libro/) está el libro, escrito en nombre de los hermanos Domecq Vergara, maquetado para encuadernar en tapa dura a **168 × 240 mm** (128 páginas):
+En [`libro/`](libro/) está el libro, escrito en nombre de los hermanos Domecq Vergara, maquetado para encuadernar en tapa dura a **168 × 240 mm** (132 páginas):
 
 - [`De-donde-venimos-imprenta.pdf`](libro/De-donde-venimos-imprenta.pdf): el interior para la imprenta, a 174 × 246 mm (3 mm de sangrado por lado, con la caja de corte marcada), páginas sueltas y consecutivas, total múltiplo de 4, capítulos en página impar.
 - [`De-donde-venimos-cubierta-stamping.pdf`](libro/De-donde-venimos-cubierta-stamping.pdf): la cubierta para grabar en oro sobre símil piel (contraportada + lomo + portada y 20 mm por lado para forrar el cartón). Lo negro es lo que se graba.
@@ -40,7 +40,7 @@ Pensado para [La Imprenta CG](https://imprentaonline.laimprentacg.com/es/product
 | Opción | Elegir |
 |---|---|
 | Tamaño | 168 × 240 |
-| Páginas | 128 en color y 0 en blanco y negro, impresión a dos caras |
+| Páginas | 132 en color y 0 en blanco y negro, impresión a dos caras |
 | Papel | estucado mate, 150 g (o 130 g, más ligero) |
 | Guardas | offset ahuesado |
 | Símil piel | verde (también hay marrón, negro, rojo y azul oscuro) |
@@ -167,7 +167,7 @@ Antepasados directos, con su número, y parientes cercanos, con la persona de tu
 18. Salvador Hidalgo y Pardo de Figueroa (Medina Sidonia, 22-XI-1865 – 1939), II marqués de Pardo de Figueroa y V de Negrón **[C]**
 19. María del Carmen Enrile y González de la Mota (17-V-1859 – 1901) **[C]**
 20. Bartolomé Bohórquez Rubiales (Ubrique, 1862 – Jerez, 15-X-1925), terrateniente, diputado a Cortes por Grazalema desde 1899 y senador por Cádiz (1919–1920) **[C]** — dato de la familia, confirmado en el Senado, Geni y Geneanet.
-21. Ana María Gómez Bohórquez († Jerez, 17-II-1940) **[C]** — madre de Ana María, José y Fermín Bohórquez Gómez.
+21. Ana María Gómez Bohórquez († Jerez, 17-II-1940) **[C]** — casó en 1902 con su primo Bartolomé (tesis de Hernani del Castillo, UCA); madre de Ana María, José y Fermín Bohórquez Gómez. Hermana de María Josefa (Ubrique, 1871 – Jerez, 18-X-1938).
 22. José de Mora-Figueroa y Ferrer (El Puerto de Santa María, 1871 – Jerez, 1929), VII marqués de Tamarón **[C]**
 23. Victoria Gómez-Imaz Vázquez (n. h. 1870) **[C]** — su hermana María Candelaria casó con Carlos Cañal y Migolla, el primer ministro de Trabajo de España (1920–1921).
 24. Juan Vicente Vergara Lassaletta (1831 – Jerez, 16-I-1900), bodeguero e industrial **[Á]**
@@ -185,7 +185,8 @@ Antepasados directos, con su número, y parientes cercanos, con la persona de tu
 36. Baltasar Hidalgo y Meléndez (1831–1894), IV marqués de Negrón **[C]**
 37. Josefa Pardo de Figueroa y de la Serna, I marquesa de Pardo de Figueroa (1927) **[C]** — hermana del «Doctor Thebussem».
 38. Joaquín Enrile y Méndez de Sotomayor (1826–1886), teniente coronel de Artillería **[Á]** · 39. María de la Paz González de la Mota y Velázquez (1825–1895) **[C]** — casaron el 5-II-1855.
-40. Fermín Bohórquez Zarco **[Á]** · 41. Ana Rubiales Olmedo **[Á]** — de Ubrique; padres del diputado Bartolomé y de Rafaela, Fermín (1870–1921), Rafael (1873–1940) y José Bohórquez Rubiales.
+40. Fermín Bohórquez Zarco († 1883), juez municipal de Ubrique **[C]** · 41. Ana Rubiales Olmedo **[C]** — de Ubrique; padres del diputado Bartolomé y de Rafaela, Fermín (1870–1921), Rafael (1873–1940) y José Bohórquez Rubiales.
+42. José Gómez Marín **[Á]** · 43. Josefa Bohórquez Romero **[Á]** — de Ubrique; padres de Ana María y de María Josefa. Hermandad probada por la esquela de 1938 (*Movimiento nobiliario*); nombres de los padres, por Geneanet.
 44. José de Mora-Figueroa y Daza (1839–1909), VI marqués de Tamarón **[C]** · 45. Francisca Ferrer y Rabech (1852–1924) **[C]**
 46. Manuel Gómez-Imaz Simón (La Habana, 3-VI-1844 – Sevilla, 1922), erudito y bibliógrafo, académico de Buenas Letras en Sevilla y gran coleccionista de la Guerra de la Independencia **[C]** · 47. Victoria Vázquez Rodríguez (n. 1849) **[C]** — hija de Ignacio Vázquez Gutiérrez, alcalde de Sevilla (nº 94).
 48. Eduardo Vergara **[Á]** · 49. María del Pilar Lassaletta y Fesser (Cádiz, 11-X-1812 – Jerez, 24-X-1903) **[Á]**
@@ -212,8 +213,8 @@ Antepasados directos, con su número, y parientes cercanos, con la persona de tu
 126. Salvador Darqui Leguía (n. 1817), comerciante en Tampico **[C]** · 127. Rosalía Sánchez Domínguez **[C]**
 76. José Nicolás Enrile Desportes **[Á]** · 77. María del Carmen Méndez de Sotomayor y Bosolongo **[Á]**
 78. Juan González de la Mota, comerciante de Jerez **[C]** · 79. Antonia Velázquez Gómez, de Medina Sidonia **[C]** — padres también de Ana, mujer de Antonio de Zulueta (Revista de Historia de El Puerto, 2023).
-80. Bartolomé Bohórquez Marchán **[Á]** · 81. Rafaela Zarco Morales **[Á]** — abuelos paternos del diputado.
-82. Rafael Rubiales **[Á]** · 83. María Olmedo **[Á]** — abuelos maternos del diputado.
+80. Bartolomé Bohórquez Marchán **[C]** · 81. Rafaela Zarco Morales **[C]** — abuelos paternos del diputado.
+82. Rafael Rubiales **[C]** · 83. María Olmedo **[C]** — abuelos maternos del diputado.
 102. José María Quesada Bardalona **[Á]** · 103. Marianne Caugh Burns **[Á]**
 96. N. Vergara **[D]** · 97. N. Vegas **[D]** — padres probables de los hermanos Vergara y Vegas, bodegueros de El Puerto.
 104. Pedro Lacave Soulé (n. 1809) **[Á]** · 105. Catalina Perrot Vignasse **[Á]**
@@ -293,7 +294,7 @@ Las órdenes militares piden probar la nobleza de sangre de los cuatro abuelos, 
 - **Caballeros de órdenes y maestrantes en tu ascendencia directa.** Calatrava: nº 2.120, 1.408, 704, 146, 66, 18 y 8. Santiago: nº 16.960, además del Doctor Thebussem, que es pariente. San Juan: nº 534. Carlos III: nº 294, 68 y 122. Reales Maestranzas de Sevilla, Ronda y Zaragoza: nº 240, 68, 60, 18 y 15.
 
 ## Lagunas y pistas
-- **Padres de Ana María Gómez Bohórquez (nº 42–43):** pedir en el Registro Civil de Jerez la certificación literal de nacimiento de su hijo Fermín Bohórquez Gómez (10-IX-1904), que recoge los cuatro abuelos.
+- **Abuelos de Ana María Gómez Bohórquez (nº 84–87):** partida de bautismo en Nuestra Señora de la O (Ubrique) y expediente matrimonial de 1902, que dará también el grado de parentesco con su marido.
 - **Padres de Eduardo Vergara Lacave (nº 12–13):** Juan Vicente Vergara Sanchiz y Eugenia María Lacave Patero, según el árbol de Luis Manuel de Villena; su acta de nacimiento (Jerez, 1940) lo dejaría documentado.
 - **Los Darqui-Leguía (nº 126):** falta el pueblo vasco del que salió Salvador para Tampico; hay Darqui o Darquy en Bayona y Ustaritz desde el siglo XVII.
 - **Eduardo Vergara (nº 48) y los Vergara del Roncal:** encaja por fechas, bodega y nombres, pero falta el documento. El libro de Alfonso de la Calle Vergara probablemente trae el árbol completo.
