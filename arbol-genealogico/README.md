@@ -52,6 +52,10 @@ Se suben el interior (`De-donde-venimos-imprenta.pdf`) y la cubierta (`De-donde-
 
 Otra opción, también en La Imprenta CG: [«Libros color tapa dura»](https://imprentaonline.laimprentacg.com/es/producto/3-imprimir-libros-color-tapa-dura) (cartoné con la cubierta impresa a todo color y cosido con hilo), en el mismo tamaño 168 × 240, papel estucado mate de 150 g y peliculado mate o tacto seda. Se suben el mismo interior y `De-donde-venimos-cubierta-impresa.pdf`, que lleva 20 mm de más por cada lado para forrar el cartón; si la imprenta pide otra medida de lomo o de sangrado, se rehace con `python3 cubierta.py --lomo MM`.
 
+### Con prisa: en A4 y en pocos días
+
+`python3 version_a4.py` amplía el libro a A4 sin rehacerlo (`De-donde-venimos-A4.pdf`) y prepara la portada en color (`De-donde-venimos-portada-A4.pdf`) y el arte del grabado en oro de portada y lomo (`De-donde-venimos-grabado-portada.pdf` y `-lomo.pdf`) con las medidas y la letra de las plantillas de [BachelorPrint](https://www.bachelorprint.com/es/imprimir-online/encuadernacion/encuadernacion-tapa-dura/), que encuaderna en tapa dura verde y anuncia entrega exprés. Hay que ejecutarlo después de `generar_libro.py` y `cubierta.py`.
+
 ## Tu línea más antigua: 25 generaciones, de 1264 a hoy
 
 Va por tu padre, los Domecq, tu trastatarabuela Carmen Núñez de Villavicencio y los marqueses de Valhermoso.

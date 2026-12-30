@@ -144,7 +144,7 @@ def front_matter():
 </section>
 <section class="front colophon-front">
   <p>Edición familiar para los hermanos Domecq Vergara y sus padres.</p>
-  <p>Compuesto en septiembre y octubre de 2026 con los recuerdos de la familia y fuentes publicadas: la Real Academia de la Historia, el Boletín Oficial del Estado, el Senado, estudios universitarios y genealogías impresas y en línea. La relación completa está al final del libro.</p>
+  <p>Compuesto entre septiembre y diciembre de 2026 con los recuerdos de la familia y fuentes publicadas: la Real Academia de la Historia, el Boletín Oficial del Estado, el Senado, estudios universitarios y genealogías impresas y en línea. La relación completa está al final del libro.</p>
   <p>Lo acompaña un árbol interactivo con las mismas fichas y el enlace a cada fuente, que se irá corrigiendo a medida que aparezcan documentos.</p>
 </section>
 <section class="front dedication">
@@ -752,7 +752,7 @@ def completar():
 <section class="colophon">
 <p>Este libro se compuso con las tipografías Alegreya y Alegreya Sans, de Juan Pablo del Peral, e IM Fell English, de Igino Marini, que reproduce las letras que el obispo John Fell legó a la imprenta de Oxford en el siglo XVII.</p>
 <p>Los escudos y los mapas se dibujaron expresamente para él; los retratos y las vistas proceden de Wikimedia Commons.</p>
-<p>Se terminó de componer en Jerez de la Frontera en octubre de 2026.</p>
+<p>Se terminó de componer en Jerez de la Frontera en diciembre de 2026.</p>
 </section>"""
 
 
