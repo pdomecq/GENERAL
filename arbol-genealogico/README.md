@@ -173,7 +173,7 @@ Antepasados directos, con su número, y parientes cercanos, con la persona de tu
 24. Juan Vicente Vergara Lassaletta (1831 – Jerez, 16-I-1900), bodeguero e industrial **[Á]**
 25. María Josefa Sanchiz Quesada (1860–1934) **[Á]**
 26. Pedro Lacave de la Rocha (1883–1926), II marqués de Fiel Pérez Calixto **[C]** — casó en Cádiz el 27-II-1908.
-27. María Josefa Patero d'Etchecopar **[Á]** — su segundo apellido es el de Juan Pablo Echecopar, socio de Pedro Lacave en Lacave y Echecopar (1830–1870).
+27. María Josefa Patero d'Etchecopar **[Á]** — casó en Cádiz el 27-II-1908; hermana de Francisco (n. 19-II-1881) y de Juan, comandante de Ingenieros († 16-IV-1935).
 28. = nº 16 · 29. = nº 17
 30. Pedro López de Carrizosa y Giles (1868–1930), I barón de Algar del Campo (1907) **[C]**
 31. María Josefa (Josefa Catalina) de Eizaguirre y Darqui-Leguía (Ciudad de México, 1891 – 1973) **[C]** — casó en 1913.
@@ -192,6 +192,7 @@ Antepasados directos, con su número, y parientes cercanos, con la persona de tu
 48. Eduardo Vergara **[Á]** · 49. María del Pilar Lassaletta y Fesser (Cádiz, 11-X-1812 – Jerez, 24-X-1903) **[Á]**
 50. Eliseo Sanchiz Basadre (Ferrol, 7-VI-1825 – 1902) **[Á]** · 51. Isabel Quesada Caugh (1842–1874) **[Á]** — ella era hermana de María Ana, la primera mujer de Juan Vicente Vergara Lassaletta.
 52. Lorenzo Lacave Perrot (1846–1905), marqués consorte de Fiel Pérez Calixto **[Á]** · 53. María del Carmen de la Rocha y Pérez (Jerez, 1859–1926), I marquesa de Fiel Pérez Calixto (1894) **[C]** — el título sigue en la familia: hoy es V marqués su bisnieto Juan Lacave y Vergara. Hija de Francisco de Paula Rocha y Aranda y de María Josefa Pérez y Molina; casó el 21-VI-1882.
+54. N. Patero **[D]** · 55. N. d'Etchecopar **[D]** — hija o nieta de Juan Pablo d'Etchecopar de Jauréguiberry (Libarrenx, 1791 – Cádiz, 1879), banquero y vicecónsul de Francia, y de Margarita Josefa Capdepon Lacoste (casados en Jerez en 1831), hija de Juan Bautista Capdepon y María Josefa Lacoste Salazar. Fuentes: Chaix d'Est-Ange, t. XVI; M. Vázquez-Fariñas, Revista de Historia de El Puerto, 66.
 60. Francisco Javier López de Carrizosa y Pavón (1825–1882), VIII marqués de Casa Pavón y I de Mochales **[C]**
 61. María del Rosario de Giles y Rivero (1837–1899) **[C]**
 62. José Andrés Eizaguirre Ganchegui (Vergara, 1857 – Ciudad de México, 1910) **[C]** · 63. Josefa Darqui-Leguía Sánchez (Tampico, 1859 – Ciudad de México, 1891) **[C]** — casaron el 10-I-1889 en Sauceda de la Borda (Zacatecas). Filiación confirmada en el *Anuario de Historia de la Iglesia Andaluza* XIII (2020), nota 625.
@@ -299,10 +300,10 @@ Las órdenes militares piden probar la nobleza de sangre de los cuatro abuelos, 
 - **Los Darqui-Leguía (nº 126):** falta el pueblo vasco del que salió Salvador para Tampico; hay Darqui o Darquy en Bayona y Ustaritz desde el siglo XVII.
 - **Eduardo Vergara (nº 48) y los Vergara del Roncal:** encaja por fechas, bodega y nombres, pero falta el documento. El libro de Alfonso de la Calle Vergara probablemente trae el árbol completo.
 - **Enlace medieval y señores de Valhermoso (1543–1681):** ver la tabla de la línea más antigua.
-- **Lacoste y Torquemada:** no aparecen como antepasados directos en ninguna rama documentada. Los Lacoste están muy cerca: Juan Pedro Lacoste heredó en 1764 con Juan Haurie el negocio del que salió la casa Domecq, y Ana María Lacoste Salazar se casó en 1821 con Pedro Lacave Miramont, sin hijos. De Torquemada no hay rastro. Si están, será en las ramas que aún faltan: Gómez (la mujer del diputado Bohórquez), Patero–Etchecopar o González de la Mota.
+- **Lacoste y Torquemada:** los Lacoste entran, con toda probabilidad, por la rama Patero d'Etchecopar (Margarita Capdepon Lacoste, nieta de los bodegueros Lacoste de Jerez, hidalgos por ejecutoria de 1797). De Torquemada no hay rastro; mirar los ascendientes de la señora Salazar.
 - **López de Carrizosa entre 1479 y 1770:** faltan las generaciones entre Íñigo López de Carrizosa y Álvaro López de Carrizosa Perea, y el enlace con Rodrigo de Carrizosa (1266). Archivo Municipal de Jerez y archivo de la Fundación del Hospital de la Santa Resurrección de Utrera.
-- **Los Patero (nº 54):** en la Armada hubo dos marinos gaditanos del apellido, Francisco Patero y Chacón (campaña del Pacífico, 1865–1866) y Santiago Patero y Micón (brigadier carlista en 1874); podrían ser de la familia, sin documento que lo pruebe.
-- **Nombres que faltan:** Patero, Etchecopar; enlace entre el II y el I marqués de Tamarón; el I marqués de Casa Pavón (Miguel José Pavón de Fuentes, Jerez, 1671) es casi seguro antepasado.
+- **Padres de María Josefa Patero (nº 54 y 55):** faltan los nombres de pila. Buscar el testamento de Juan Pablo Echecopar (Cádiz, 27-X-1877; AHPC, protocolos, notaría 2, leg. 650, fols. 5.210-5.215) y la partida de matrimonio de 1908. No fue el padre ninguno de los dos marinos del apellido: murieron hacia 1868 y en 1878, y un hermano de María Josefa nació en 1881.
+- **Otros eslabones:** enlace entre el II y el I marqués de Tamarón; el I marqués de Casa Pavón (Miguel José Pavón de Fuentes, Jerez, 1671) es casi seguro antepasado.
 - **Archivos para seguir (no consultados; esta investigación es solo en línea):** Registro Civil de Jerez; Archivo Diocesano de Asidonia-Jerez (Jerez, Ubrique, Villamartín, Arcos, Medina Sidonia); Archivo Histórico Municipal de Ubrique (padrones); Archivo Municipal de Villamartín; Archivo Histórico Provincial de Cádiz (protocolos); Archivo General del Arzobispado de Sevilla (expedientes matrimoniales); Archivo Municipal de El Puerto de Santa María.
 - **Obras:** *La familia Vergara del Norte al Sur* (Alfonso de la Calle Vergara); *El negocio del vino en la ciudad de Cádiz. Historia empresarial de Lacave y Compañía, 1810–1927* (M. Vázquez Fariñas y M. C. Cózar Navarro); *Notas genealógicas* del Doctor Thebussem (1888–1889); *La casa de Domecq d'Usquain* (J. A. Delgado y Orellana, 1966).
 
